@@ -1,12 +1,11 @@
-<!-- cd /d "e:\LangChain-Multi-Agent-System" -->
-<!-- pip install -r requirments.txt -->
+# Install with: pip install -r requirments.txt
 
 
 # Core LLM + LangChain ecosystem
 langchain>=0.2.0
 langchain-core>=0.2.0
 langchain-community>=0.2.0
-langchain-openai>=0.1.0
+langchain-openai>=0.1.0  
 langchain-anthropic>=1.0.0
 langchain-google-genai>=4.0.0
 streamlit>=1.0.0
@@ -26,3 +25,5 @@ python-dotenv>=1.0.0
 
 # Logging / debugging (optional but recommended)
 rich>=13.7.0
+
+#cd /d "e:\LangChain-Multi-Agent-System"
